@@ -1,0 +1,5 @@
+:HL["/gricko-grill-v3/_next/static/chunks/229ul5d-u50qx.css","style"]
+:HL["/gricko-grill-v3/_next/static/media/75affa71d1e2f6a7-s.p.17-aodiw50953.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gricko-grill-v3/_next/static/media/9e9f04e3c37952ab-s.p.0pan85mumqyf3.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["https://images.unsplash.com/photo-1627947063935-55577ec3c2e1?auto=format&fit=crop&w=1900&q=80","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"R8fugWRQLtLdAfsBz0M8g"}
